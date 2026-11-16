@@ -44,6 +44,8 @@
 
 package leetcode.editor.cn;
 
+import leetcode.common.ListNode;
+
 public class ReverseLinkedList {
     public static void main(String[] args) {
         Solution solution = new ReverseLinkedList().new Solution();
@@ -95,20 +97,4 @@ public class ReverseLinkedList {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    public class ListNode {
-        int val;
-        ListNode next;
-
-        ListNode() {
-        }
-
-        ListNode(int val) {
-            this.val = val;
-        }
-
-        ListNode(int val, ListNode next) {
-            this.val = val;
-            this.next = next;
-        }
-    }
 }

@@ -33,6 +33,8 @@
 
 package leetcode.editor.cn;
 
+import leetcode.common.TreeNode;
+
 public class MinimumDepthOfBinaryTree {
     public static void main(String[] args) {
         Solution solution = new MinimumDepthOfBinaryTree().new Solution();
@@ -74,22 +76,4 @@ public class MinimumDepthOfBinaryTree {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    public class TreeNode {
-        int val;
-        TreeNode left;
-        TreeNode right;
-
-        TreeNode() {
-        }
-
-        TreeNode(int val) {
-            this.val = val;
-        }
-
-        TreeNode(int val, TreeNode left, TreeNode right) {
-            this.val = val;
-            this.left = left;
-            this.right = right;
-        }
-    }
 }

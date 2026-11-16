@@ -55,6 +55,8 @@
 
 package leetcode.editor.cn;
 
+import leetcode.common.ListNode;
+
 public class LinkedListCycle {
     public static void main(String[] args) {
         Solution solution = new LinkedListCycle().new Solution();
@@ -94,13 +96,4 @@ public class LinkedListCycle {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    class ListNode {
-        int val;
-        ListNode next;
-
-        ListNode(int x) {
-            val = x;
-            next = null;
-        }
-    }
 }

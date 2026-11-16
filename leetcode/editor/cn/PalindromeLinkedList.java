@@ -33,6 +33,8 @@
 
 package leetcode.editor.cn;
 
+import leetcode.common.ListNode;
+
 public class PalindromeLinkedList {
     public static void main(String[] args) {
         Solution solution = new PalindromeLinkedList().new Solution();
@@ -77,7 +79,7 @@ public class PalindromeLinkedList {
         public ListNode endOfFirstHalf(ListNode head) {
             ListNode slow = head;
             ListNode fast = head;
-            while (fast.next == null || fast.next.next == null) {
+            while (fast.next != null && fast.next.next != null) {
                 slow = slow.next;
                 fast = fast.next.next;
             }
@@ -98,20 +100,4 @@ public class PalindromeLinkedList {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    public class ListNode {
-        int val;
-        ListNode next;
-
-        ListNode() {
-        }
-
-        ListNode(int val) {
-            this.val = val;
-        }
-
-        ListNode(int val, ListNode next) {
-            this.val = val;
-            this.next = next;
-        }
-    }
 }

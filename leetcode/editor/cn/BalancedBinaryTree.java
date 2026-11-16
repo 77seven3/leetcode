@@ -36,6 +36,8 @@
 
 package leetcode.editor.cn;
 
+import leetcode.common.TreeNode;
+
 public class BalancedBinaryTree {
     public static void main(String[] args) {
         Solution solution = new BalancedBinaryTree().new Solution();
@@ -90,23 +92,4 @@ public class BalancedBinaryTree {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    public class TreeNode {
-        int val;
-        TreeNode left;
-        TreeNode right;
-
-        TreeNode() {
-        }
-
-        TreeNode(int val) {
-            this.val = val;
-        }
-
-        TreeNode(int val, TreeNode left, TreeNode right) {
-            this.val = val;
-            this.left = left;
-            this.right = right;
-        }
-    }
-
 }

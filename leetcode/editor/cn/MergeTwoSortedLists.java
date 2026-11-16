@@ -37,46 +37,20 @@
 
 package leetcode.editor.cn;
 
+import leetcode.common.ListNode;
+
+import java.util.Arrays;
+
 public class MergeTwoSortedLists {
     public static void main(String[] args) {
-        // Solution solution = new MergeTwoSortedLists().new Solution();
-        // 在这里写测试用例
+        Solution solution = new MergeTwoSortedLists().new Solution();
 
-        // 1. 实例化外部类和 Solution 类
-        MergeTwoSortedLists outer = new MergeTwoSortedLists();
-        Solution solution = outer.new Solution();
-
-        // 2. 构造测试链表 l1: [1, 2, 4]
-        ListNode l1 = outer.new ListNode(1);
-        l1.next = outer.new ListNode(2);
-        l1.next.next = outer.new ListNode(4);
-
-        // 3. 构造测试链表 l2: [1, 3, 4]
-        ListNode l2 = outer.new ListNode(1);
-        l2.next = outer.new ListNode(3);
-        l2.next.next = outer.new ListNode(4);
-
-        // 4. 调用你的解法
+        ListNode l1 = ListNode.fromArray(1, 2, 4);
+        ListNode l2 = ListNode.fromArray(1, 3, 4);
         ListNode mergedList = solution.mergeTwoLists(l1, l2);
 
-        // 5. 打印结果，预期输出: [1, 1, 2, 3, 4, 4]
-        printList(mergedList);
-
-    }
-
-    // 辅助方法：用来将链表打印成数组的格式，方便对比结果
-    public static void printList(ListNode head) {
-        StringBuilder sb = new StringBuilder();
-        sb.append("[");
-        while (head != null) {
-            sb.append(head.val);
-            if (head.next != null) {
-                sb.append(", ");
-            }
-            head = head.next;
-        }
-        sb.append("]");
-        System.out.println(sb.toString());
+        // 预期输出: [1, 1, 2, 3, 4, 4]
+        System.out.println(Arrays.toString(ListNode.toArray(mergedList)));
     }
     // leetcode submit region begin(Prohibit modification and deletion)
 
@@ -124,21 +98,4 @@ public class MergeTwoSortedLists {
 
     }
 // leetcode submit region end(Prohibit modification and deletion)
-
-    public class ListNode {
-        int val;
-        ListNode next;
-
-        ListNode() {
-        }
-
-        ListNode(int val) {
-            this.val = val;
-        }
-
-        ListNode(int val, ListNode next) {
-            this.val = val;
-            this.next = next;
-        }
-    }
 }

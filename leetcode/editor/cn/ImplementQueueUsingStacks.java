@@ -62,51 +62,10 @@
 
 package leetcode.editor.cn;
 
-import java.util.Stack;
-
 public class ImplementQueueUsingStacks {
     // leetcode submit region begin(Prohibit modification and deletion)
-    class MyQueue {
-        // 输入栈，专门负责入队
-        private Stack<Integer> inStack;
-        // 输出栈，专门负责出队
-        private Stack<Integer> outStack;
-
-        public MyQueue() {
-            inStack = new Stack<>();
-            outStack = new Stack<>();
-        }
-
-        public void push(int x) {
-            inStack.push(x);
-        }
-
-        public int pop() {
-            // 确保输出栈有元素，如果没有就去输入栈搬运
-            in2out();
-            return outStack.pop();
-        }
-
-        public int peek() {
-            // 确保输出栈有元素，如果没有就去输入栈搬运
-            in2out();
-            return outStack.peek();
-        }
-
-        public boolean empty() {
-            // 只有当输入栈和输出栈同时为空时，队列才算真正为空
-            return inStack.isEmpty() && outStack.isEmpty();
-        }
-
-        // 核心辅助逻辑：把输入栈的元素倾倒进输出栈
-        private void in2out() {
-            // 当输出栈为空时，才进行搬运！
-            if (outStack.isEmpty()) {
-                while (!inStack.isEmpty()) {
-                    outStack.push(inStack.pop());
-                }
-            }
-        }
+    // 本地复用公共实现；Export-LeetCodeSubmission.ps1 会将实现内联为可提交代码。
+    class MyQueue extends leetcode.common.MyQueue {
     }
 
 /**

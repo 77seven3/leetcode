@@ -44,6 +44,11 @@
 
 package leetcode.editor.cn;
 
+import leetcode.common.TreeNode;
+
+import java.util.ArrayDeque;
+import java.util.Deque;
+
 public class CountCompleteTreeNodes {
     public static void main(String[] args) {
         Solution solution = new CountCompleteTreeNodes().new Solution();
@@ -69,7 +74,7 @@ public class CountCompleteTreeNodes {
     class Solution {
         /*public int countNodes(TreeNode root) {
             if (root == null) return 0;
-            Stack<TreeNode> stack = new Stack<>();
+            Deque<TreeNode> stack = new ArrayDeque<>();
             int count = 0;
             stack.push(root);
             while (!stack.isEmpty()) {
@@ -134,22 +139,4 @@ public class CountCompleteTreeNodes {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    public class TreeNode {
-        int val;
-        TreeNode left;
-        TreeNode right;
-
-        TreeNode() {
-        }
-
-        TreeNode(int val) {
-            this.val = val;
-        }
-
-        TreeNode(int val, TreeNode left, TreeNode right) {
-            this.val = val;
-            this.left = left;
-            this.right = right;
-        }
-    }
 }

@@ -90,6 +90,8 @@
 
 package leetcode.editor.cn;
 
+import leetcode.common.ListNode;
+
 public class IntersectionOfTwoLinkedLists {
     public static void main(String[] args) {
         Solution solution = new IntersectionOfTwoLinkedLists().new Solution();
@@ -136,13 +138,4 @@ public class IntersectionOfTwoLinkedLists {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    public class ListNode {
-        int val;
-        ListNode next;
-
-        ListNode(int x) {
-            val = x;
-            next = null;
-        }
-    }
 }

@@ -59,9 +59,12 @@
 
 package leetcode.editor.cn;
 
-import com.sun.source.tree.Tree;
+import leetcode.common.TreeNode;
 
-import java.util.*;
+import java.util.ArrayDeque;
+import java.util.Deque;
+import java.util.LinkedList;
+import java.util.List;
 
 public class BinaryTreePostorderTraversal {
     public static void main(String[] args) {
@@ -95,9 +98,9 @@ public class BinaryTreePostorderTraversal {
             if (root == null) {
                 return res;
             }
-            Stack<TreeNode> stack = new Stack<>();
+            Deque<TreeNode> stack = new ArrayDeque<>();
             stack.push(root);
-            while (!stack.empty()) {
+            while (!stack.isEmpty()) {
                 TreeNode node = stack.pop();
                 res.addFirst(node.val);
                 if (node.left != null) {
@@ -113,22 +116,4 @@ public class BinaryTreePostorderTraversal {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    public class TreeNode {
-        int val;
-        TreeNode left;
-        TreeNode right;
-
-        TreeNode() {
-        }
-
-        TreeNode(int val) {
-            this.val = val;
-        }
-
-        TreeNode(int val, TreeNode left, TreeNode right) {
-            this.val = val;
-            this.left = left;
-            this.right = right;
-        }
-    }
 }

@@ -40,7 +40,10 @@
 
 package leetcode.editor.cn;
 
-import java.util.Stack;
+import leetcode.common.TreeNode;
+
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 public class InvertBinaryTree {
     public static void main(String[] args) {
@@ -67,7 +70,7 @@ public class InvertBinaryTree {
     class Solution {
         public TreeNode invertTree(TreeNode root) {
             if (root == null) return null;
-            Stack<TreeNode> stack = new Stack<>();
+            Deque<TreeNode> stack = new ArrayDeque<>();
             stack.push(root);
             while (!stack.isEmpty()) {
                 TreeNode node = stack.pop();
@@ -82,22 +85,4 @@ public class InvertBinaryTree {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    public class TreeNode {
-        int val;
-        TreeNode left;
-        TreeNode right;
-
-        TreeNode() {
-        }
-
-        TreeNode(int val) {
-            this.val = val;
-        }
-
-        TreeNode(int val, TreeNode left, TreeNode right) {
-            this.val = val;
-            this.left = left;
-            this.right = right;
-        }
-    }
 }

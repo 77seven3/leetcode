@@ -56,46 +56,12 @@
 
 package leetcode.editor.cn;
 
-import java.util.LinkedList;
-import java.util.Queue;
-
 public class ImplementStackUsingQueues {
 
     // 核心解法： 使用单个队列模拟栈，每次 push 新元素后，将队列中原有的旧元素依次出队并重新入队到队尾，从而把最新加入的元素“顶”到队头，完美实现“后入先出（LIFO）”。
     // leetcode submit region begin(Prohibit modification and deletion)
-    class MyStack {
-        private Queue<Integer> queue;
-
-        public MyStack() {
-            queue = new LinkedList<>();
-        }
-
-        public void push(int x) {
-            // 1. 记录当前队列的长度（也就是我们要翻转的旧元素个数）
-            int size = queue.size();
-
-            // 2. 将新元素加入队尾
-            queue.offer(x);
-
-            // 3. 将前面的所有旧元素依次出队，并重新排到队尾
-            for (int i = 0; i < size; i++) {
-                queue.offer(queue.poll());
-            }
-        }
-
-        public int pop() {
-            // 因为我们在 push 时已经保证最后进来的元素在队头，直接 poll 即可
-            return queue.poll();
-        }
-
-        public int top() {
-            // 直接查看队头元素
-            return queue.peek();
-        }
-
-        public boolean empty() {
-            return queue.isEmpty();
-        }
+    // 本地复用公共实现；Export-LeetCodeSubmission.ps1 会将实现内联为可提交代码。
+    class MyStack extends leetcode.common.MyStack {
     }
 
 /**

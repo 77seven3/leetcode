@@ -40,9 +40,12 @@
 
 package leetcode.editor.cn;
 
+import leetcode.common.TreeNode;
+
+import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.Deque;
 import java.util.List;
-import java.util.Stack;
 
 public class BinaryTreeInorderTraversal {
     public static void main(String[] args) {
@@ -75,7 +78,7 @@ public class BinaryTreeInorderTraversal {
 
             // 迭代
             List<Integer> res = new ArrayList<>();
-            Stack<TreeNode> stack = new Stack<>();
+            Deque<TreeNode> stack = new ArrayDeque<>();
             TreeNode cur = root;
             while (cur != null || !stack.isEmpty()) {
                 // 1. 一路向左冲，把路径上的所有节点都压入“备忘录”栈中
@@ -106,23 +109,4 @@ public class BinaryTreeInorderTraversal {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    public class TreeNode {
-        int val;
-        TreeNode left;
-        TreeNode right;
-
-        TreeNode() {
-        }
-
-        TreeNode(int val) {
-            this.val = val;
-        }
-
-        TreeNode(int val, TreeNode left, TreeNode right) {
-            this.val = val;
-            this.left = left;
-            this.right = right;
-        }
-    }
-
 }

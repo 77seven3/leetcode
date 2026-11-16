@@ -45,6 +45,8 @@
 
 package leetcode.editor.cn;
 
+import leetcode.common.TreeNode;
+
 public class PathSum {
     public static void main(String[] args) {
         Solution solution = new PathSum().new Solution();
@@ -89,22 +91,4 @@ public class PathSum {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    public class TreeNode {
-        int val;
-        TreeNode left;
-        TreeNode right;
-
-        TreeNode() {
-        }
-
-        TreeNode(int val) {
-            this.val = val;
-        }
-
-        TreeNode(int val, TreeNode left, TreeNode right) {
-            this.val = val;
-            this.left = left;
-            this.right = right;
-        }
-    }
 }

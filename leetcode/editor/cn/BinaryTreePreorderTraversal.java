@@ -59,9 +59,12 @@
 
 package leetcode.editor.cn;
 
+import leetcode.common.TreeNode;
+
+import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.Deque;
 import java.util.List;
-import java.util.Stack;
 
 public class BinaryTreePreorderTraversal {
     public static void main(String[] args) {
@@ -113,10 +116,10 @@ public class BinaryTreePreorderTraversal {
             if (root == null) {
                 return res;
             }
-            Stack<TreeNode> stack = new Stack<>();
+            Deque<TreeNode> stack = new ArrayDeque<>();
             // 初始化 将根节点压入栈中
             stack.push(root);
-            while (!stack.empty()) {
+            while (!stack.isEmpty()) {
                 TreeNode node = stack.pop();
                 res.add(node.val);
                 // 因为栈是后进先出 (LIFO)，所以必须先压右节点，再压左节点！
@@ -132,22 +135,4 @@ public class BinaryTreePreorderTraversal {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    public class TreeNode {
-        int val;
-        TreeNode left;
-        TreeNode right;
-
-        TreeNode() {
-        }
-
-        TreeNode(int val) {
-            this.val = val;
-        }
-
-        TreeNode(int val, TreeNode left, TreeNode right) {
-            this.val = val;
-            this.left = left;
-            this.right = right;
-        }
-    }
 }

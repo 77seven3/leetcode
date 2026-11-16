@@ -38,9 +38,10 @@
 
 package leetcode.editor.cn;
 
+import leetcode.common.TreeNode;
+
 import java.util.LinkedList;
 import java.util.Queue;
-import java.util.Stack;
 
 public class SameTree {
     public static void main(String[] args) {
@@ -103,22 +104,4 @@ public class SameTree {
     }
 
     // leetcode submit region end(Prohibit modification and deletion)
-    public class TreeNode {
-        int val;
-        TreeNode left;
-        TreeNode right;
-
-        TreeNode() {
-        }
-
-        TreeNode(int val) {
-            this.val = val;
-        }
-
-        TreeNode(int val, TreeNode left, TreeNode right) {
-            this.val = val;
-            this.left = left;
-            this.right = right;
-        }
-    }
 }
